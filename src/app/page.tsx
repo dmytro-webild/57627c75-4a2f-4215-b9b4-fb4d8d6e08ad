@@ -31,22 +31,10 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarLayoutFloatingOverlay
       navItems={[
-        {
-          name: "Solutions",
-          id: "#services",
-        },
-        {
-          name: "Network",
-          id: "#metrics",
-        },
-        {
-          name: "Partners",
-          id: "#social-proof",
-        },
-        {
-          name: "Contact",
-          id: "#contact",
-        },
+        { name: "Solutions", id: "#services" },
+        { name: "Network", id: "#metrics" },
+        { name: "Partners", id: "#social-proof" },
+        { name: "Contact", id: "#contact" },
       ]}
       brandName="Masarat Tayybah"
     />
@@ -59,26 +47,11 @@ export default function LandingPage() {
       imageSrc="http://img.b2bpic.net/free-photo/vintage-landscape-photo_23-2149728862.jpg"
       showBlur={true}
       avatars={[
-        {
-          src: "http://img.b2bpic.net/free-photo/portrait-successful-businessman-manager-ceo-holding-tablet-walking-through-warehouse-storage-area-looking-towards-shelves_342744-1499.jpg",
-          alt: "Executive manager",
-        },
-        {
-          src: "http://img.b2bpic.net/free-photo/businesswoman-working-warehouse_329181-12853.jpg",
-          alt: "Logistics coordinator",
-        },
-        {
-          src: "http://img.b2bpic.net/free-photo/smart-indian-engineer-man-wearing-safety-helmet-doing-stock-tick-check-cardboard-stock-product-management-factory-warehouse-background_609648-1393.jpg",
-          alt: "Senior site engineer",
-        },
-        {
-          src: "http://img.b2bpic.net/free-photo/portrait-successful-middle-aged-manager-businessman-holding-tablet-computer-large-warehouse-organizing-distribution_342744-1548.jpg",
-          alt: "Operations director",
-        },
-        {
-          src: "http://img.b2bpic.net/free-photo/professional-portrait-positive-smiling-industrial-worker_74855-5110.jpg",
-          alt: "Site supervisor",
-        },
+        { src: "http://img.b2bpic.net/free-photo/portrait-successful-businessman-manager-ceo-holding-tablet-walking-through-warehouse-storage-area-looking-towards-shelves_342744-1499.jpg", alt: "Executive manager" },
+        { src: "http://img.b2bpic.net/free-photo/businesswoman-working-warehouse_329181-12853.jpg", alt: "Logistics coordinator" },
+        { src: "http://img.b2bpic.net/free-photo/smart-indian-engineer-man-wearing-safety-helmet-doing-stock-tick-check-cardboard-stock-product-management-factory-warehouse-background_609648-1393.jpg", alt: "Senior site engineer" },
+        { src: "http://img.b2bpic.net/free-photo/portrait-successful-middle-aged-manager-businessman-holding-tablet-computer-large-warehouse-organizing-distribution_342744-1548.jpg", alt: "Operations director" },
+        { src: "http://img.b2bpic.net/free-photo/professional-portrait-positive-smiling-industrial-worker_74855-5110.jpg", alt: "Site supervisor" },
       ]}
       avatarText="Trusted by 500+ industrial leaders"
     />
@@ -89,9 +62,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       title="Industrial Excellence at Scale."
       description={[
-        "Founded on the principles of speed and precision, we bridge the gap between energy supply and infrastructure demand.",
-        "Our logistics network provides unmatched reliability for the Kingdom's most critical projects.",
-      ]}
+        "Founded on the principles of speed and precision, we bridge the gap between energy supply and infrastructure demand.",        "Our logistics network provides unmatched reliability for the Kingdom's most critical projects."]}
     />
   </div>
 
@@ -100,20 +71,8 @@ export default function LandingPage() {
       animationType="depth-3d"
       textboxLayout="default"
       useInvertedBackground={false}
-      negativeCard={{
-        items: [
-          "Legacy Supply Chain Issues",
-          "Operational Inefficiency",
-          "Logistics Bottlenecks",
-        ],
-      }}
-      positiveCard={{
-        items: [
-          "Real-time Tracking",
-          "Automated Bulk Supply",
-          "Nationwide Coverage",
-        ],
-      }}
+      negativeCard={{ items: ["Legacy Supply Chain Issues", "Operational Inefficiency", "Logistics Bottlenecks"] }}
+      positiveCard={{ items: ["Real-time Tracking", "Automated Bulk Supply", "Nationwide Coverage"] }}
       title="Industrial Infrastructure Solutions"
       description="End-to-end management of fuel supply chains."
     />
@@ -126,21 +85,9 @@ export default function LandingPage() {
       gridVariant="bento-grid"
       useInvertedBackground={true}
       metrics={[
-        {
-          id: "m1",
-          value: "500+",
-          description: "Delivery Trucks Active",
-        },
-        {
-          id: "m2",
-          value: "24/7",
-          description: "Operational Readiness",
-        },
-        {
-          id: "m3",
-          value: "99.9%",
-          description: "Delivery Precision",
-        },
+        { id: "m1", value: "500+", description: "Delivery Trucks Active" },
+        { id: "m2", value: "24/7", description: "Operational Readiness" },
+        { id: "m3", value: "99.9%", description: "Delivery Precision" },
       ]}
       title="Logistics Data Matrix"
       description="Real-time monitoring across our nationwide fleet."
@@ -149,52 +96,17 @@ export default function LandingPage() {
 
   <div id="products" data-section="products">
       <ProductCardFour
+      animationType="blur-reveal"
       textboxLayout="default"
       gridVariant="three-columns-all-equal-width"
       useInvertedBackground={false}
       products={[
-        {
-          id: "p1",
-          name: "Premium Diesel S-10",
-          price: "Scale-dependent",
-          variant: "Industrial Grade",
-          imageSrc: "http://img.b2bpic.net/free-photo/blank-cargo-truck-road_23-2151751317.jpg",
-        },
-        {
-          id: "p2",
-          name: "Bulk Logistics Fuel",
-          price: "On Request",
-          variant: "Volume Focused",
-          imageSrc: "http://img.b2bpic.net/free-photo/4x4-richtersveld-park_181624-23340.jpg",
-        },
-        {
-          id: "p3",
-          name: "Infrastructure Support",
-          price: "Project Based",
-          variant: "24/7 Support",
-          imageSrc: "http://img.b2bpic.net/free-photo/oil-rigs-sunset-created-with-generative-ai-technology_185193-110081.jpg",
-        },
-        {
-          id: "p4",
-          name: "Mobile Tanker Service",
-          price: "Custom",
-          variant: "Flexible",
-          imageSrc: "http://img.b2bpic.net/free-photo/photorealistic-scene-with-warehouse-logistics-operations_23-2151468809.jpg",
-        },
-        {
-          id: "p5",
-          name: "Refinery Logistics",
-          price: "Custom",
-          variant: "Scale Focused",
-          imageSrc: "http://img.b2bpic.net/free-photo/truck-logistics-operation-dusk_23-2151468840.jpg",
-        },
-        {
-          id: "p6",
-          name: "Safety-First Fleet",
-          price: "Custom",
-          variant: "Compliance Ready",
-          imageSrc: "http://img.b2bpic.net/free-photo/overhead-aerial-drone-shot-narrow-desert-road-with-car-side-road_181624-3251.jpg",
-        },
+        { id: "p1", name: "Premium Diesel S-10", price: "Scale-dependent", variant: "Industrial Grade", imageSrc: "http://img.b2bpic.net/free-photo/blank-cargo-truck-road_23-2151751317.jpg" },
+        { id: "p2", name: "Bulk Logistics Fuel", price: "On Request", variant: "Volume Focused", imageSrc: "http://img.b2bpic.net/free-photo/4x4-richtersveld-park_181624-23340.jpg" },
+        { id: "p3", name: "Infrastructure Support", price: "Project Based", variant: "24/7 Support", imageSrc: "http://img.b2bpic.net/free-photo/oil-rigs-sunset-created-with-generative-ai-technology_185193-110081.jpg" },
+        { id: "p4", name: "Mobile Tanker Service", price: "Custom", variant: "Flexible", imageSrc: "http://img.b2bpic.net/free-photo/photorealistic-scene-with-warehouse-logistics-operations_23-2151468809.jpg" },
+        { id: "p5", name: "Refinery Logistics", price: "Custom", variant: "Scale Focused", imageSrc: "http://img.b2bpic.net/free-photo/truck-logistics-operation-dusk_23-2151468840.jpg" },
+        { id: "p6", name: "Safety-First Fleet", price: "Custom", variant: "Compliance Ready", imageSrc: "http://img.b2bpic.net/free-photo/overhead-aerial-drone-shot-narrow-desert-road-with-car-side-road_181624-3251.jpg" },
       ]}
       title="Infrastructure Supply Catalog"
       description="High-performance petroleum and fuel solutions for industrial needs."
@@ -205,15 +117,7 @@ export default function LandingPage() {
       <SocialProofOne
       textboxLayout="split"
       useInvertedBackground={true}
-      names={[
-        "Saudi Aramco",
-        "NEOM Logistics",
-        "Red Sea Global",
-        "National Infrastructure",
-        "Energy Corp",
-        "Kingdom Logistics",
-        "Gulf Industrial Co",
-      ]}
+      names={["Saudi Aramco", "NEOM Logistics", "Red Sea Global", "National Infrastructure", "Energy Corp", "Kingdom Logistics", "Gulf Industrial Co"]}
       title="Industrial Partners"
       description="Fueling the largest projects in the Kingdom."
     />
@@ -221,49 +125,15 @@ export default function LandingPage() {
 
   <div id="testimonials" data-section="testimonials">
       <TestimonialCardThirteen
+      animationType="blur-reveal"
       textboxLayout="default"
       useInvertedBackground={false}
       testimonials={[
-        {
-          id: "1",
-          name: "Ahmed Al-Harbi",
-          handle: "@infrastructure_lead",
-          testimonial: "Exceptional precision in supply chain delivery.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/smart-indian-engineer-man-wearing-safety-helmet-doing-stock-tick-check-cardboard-stock-product-management-factory-warehouse-background_609648-1401.jpg",
-        },
-        {
-          id: "2",
-          name: "Sarah Mansour",
-          handle: "@energy_dev",
-          testimonial: "Reliability at a scale we have never seen before.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/young-workman-wearing-white-hard-hat_1303-26649.jpg",
-        },
-        {
-          id: "3",
-          name: "Khalid Saeed",
-          handle: "@logistics_ops",
-          testimonial: "The best infrastructure partner for fuel logistics.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/man-talks-business-phone_482257-96757.jpg",
-        },
-        {
-          id: "4",
-          name: "Omar Fayed",
-          handle: "@refinery_man",
-          testimonial: "Unbeatable operational readiness and safety.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-holding-clipboard_23-2149214304.jpg",
-        },
-        {
-          id: "5",
-          name: "Layla Hassan",
-          handle: "@procurement_dir",
-          testimonial: "Truly a billion-dollar industrial experience.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/businesswoman-working-warehouse_329181-12782.jpg",
-        },
+        { id: "1", name: "Ahmed Al-Harbi", handle: "@infrastructure_lead", testimonial: "Exceptional precision in supply chain delivery.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/smart-indian-engineer-man-wearing-safety-helmet-doing-stock-tick-check-cardboard-stock-product-management-factory-warehouse-background_609648-1401.jpg" },
+        { id: "2", name: "Sarah Mansour", handle: "@energy_dev", testimonial: "Reliability at a scale we have never seen before.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/young-workman-wearing-white-hard-hat_1303-26649.jpg" },
+        { id: "3", name: "Khalid Saeed", handle: "@logistics_ops", testimonial: "The best infrastructure partner for fuel logistics.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/man-talks-business-phone_482257-96757.jpg" },
+        { id: "4", name: "Omar Fayed", handle: "@refinery_man", testimonial: "Unbeatable operational readiness and safety.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-holding-clipboard_23-2149214304.jpg" },
+        { id: "5", name: "Layla Hassan", handle: "@procurement_dir", testimonial: "Truly a billion-dollar industrial experience.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/businesswoman-working-warehouse_329181-12782.jpg" },
       ]}
       showRating={true}
       title="Partner Feedback"
@@ -274,32 +144,19 @@ export default function LandingPage() {
   <div id="contact" data-section="contact">
       <ContactCTA
       useInvertedBackground={true}
-      background={{
-        variant: "sparkles-gradient",
-      }}
+      background={{ variant: "sparkles-gradient" }}
       tag="Get Started"
       title="Power The Future Together."
       description="Ready to scale your industrial energy requirements? Contact our leadership team today."
-      buttons={[
-        {
-          text: "Start Inquiry",
-          href: "#",
-        },
-      ]}
+      buttons={[{ text: "Start Inquiry", href: "#" }]}
     />
   </div>
 
   <div id="footer" data-section="footer">
       <FooterLogoReveal
       logoText="Masarat Tayybah"
-      leftLink={{
-        text: "Privacy Policy",
-        href: "#",
-      }}
-      rightLink={{
-        text: "Terms of Service",
-        href: "#",
-      }}
+      leftLink={{ text: "Privacy Policy", href: "#" }}
+      rightLink={{ text: "Terms of Service", href: "#" }}
     />
   </div>
       </ReactLenis>
