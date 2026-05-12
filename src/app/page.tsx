@@ -12,8 +12,18 @@ import ProductCardFour from '@/components/sections/product/ProductCardFour';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialCardThirteen from '@/components/sections/testimonial/TestimonialCardThirteen';
 import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
+import ButtonElasticEffect from '@/components/button/ButtonElasticEffect/ButtonElasticEffect';
 
 export default function LandingPage() {
+  const downloadFiles = () => {
+    const link = document.createElement('a');
+    link.href = '/project-files.zip';
+    link.download = 'project-files.zip';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  };
+
   return (
     <ThemeProvider
         defaultButtonVariant="hover-magnetic"
@@ -54,6 +64,10 @@ export default function LandingPage() {
         { src: "http://img.b2bpic.net/free-photo/professional-portrait-positive-smiling-industrial-worker_74855-5110.jpg", alt: "Site supervisor" },
       ]}
       avatarText="Trusted by 500+ industrial leaders"
+      buttons={[
+        { text: "Request Supply", href: "#contact" },
+        { text: "Download Project Assets", onClick: downloadFiles }
+      ]}
     />
   </div>
 
